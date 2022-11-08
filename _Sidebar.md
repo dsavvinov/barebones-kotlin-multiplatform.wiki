@@ -17,5 +17,6 @@
 # Kotlin compilation model
 
 * [Compiling for "external" clients](https://github.com/dsavvinov/mpp-without-gradle/wiki/Compiling-for-%22external%22-clients)
+
 * [Compiling for "internal" clients](https://github.com/dsavvinov/mpp-without-gradle/wiki/Compiling-for-%22internal%22-clients)
 
