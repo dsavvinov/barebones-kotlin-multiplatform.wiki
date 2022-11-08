@@ -1,6 +1,3 @@
-# Kotlin Multiplatform Barebones Build
-MVP of Kotlin Multiplatform library/app built barebones (without Gradle)
-
 ## Setting up the environment
 
 1. Download the latest Kotlin Distribution `kotlin-compiler-<version>` (I've checked everything on 1.7.20 version) from [GitHub Releases](https://github.com/JetBrains/kotlin/releases) page 
