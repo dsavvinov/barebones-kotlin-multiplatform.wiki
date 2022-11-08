@@ -1,6 +1,6 @@
 # Intro
 
-* ## [Setting up the repository](https://github.com/dsavvinov/mpp-without-gradle/wiki#setting-up-the-environment)
+* [Setting up the repository](https://github.com/dsavvinov/mpp-without-gradle/wiki#setting-up-the-environment)
 
 * [Usage of kmmBuilder](https://github.com/dsavvinov/mpp-without-gradle/wiki#usage)
 
