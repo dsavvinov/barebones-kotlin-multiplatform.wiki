@@ -1,0 +1,1 @@
+MVP of Kotlin Multiplatform library/app built with barebones without Gradle
