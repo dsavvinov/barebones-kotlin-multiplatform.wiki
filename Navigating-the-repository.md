@@ -42,7 +42,7 @@ in subject.
 * `buildInfra/logic` contains a logic describing the whole process of compilation and distribution. This logic is written in form of a Kotlin program - reasons for that are purely subjective, and it should be trivial to convert this logic to any scripting language (like Python), plain shell (like bash), or even into a plugin for a different build system.
 * `buildInfra/output` will contain the binary output of running Kotlin Compiler and related tools
 
-## Source Code Structure of `logic`
+## Source code structure of the `logic`-project
 
 There are a few simple abstractions there:
 
