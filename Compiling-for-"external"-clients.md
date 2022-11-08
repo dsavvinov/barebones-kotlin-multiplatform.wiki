@@ -35,7 +35,7 @@ mpp-without-gradle/buildInfra/output/TransitiveDependency/assembly/jvmMain/org/j
 
 First of all, we can see that the file `commonMain/justCommon.kt` with the simple function `fun justCommon(): String` got compiled into respective .class-file. This illustrates the point of platform-specific artifacts being "fat" and including the common API. 
 
-Second, let's observe that the file `commonMain/TransitiveCommon.kt` doesn't have a corresponding class-file. It's because the only declaration in this file is `expect class TransitiveCommon`, which got replaced by `actual class TransitiveCommon`, declared in `transitiveJvm.kt` (and thus it placed in `TransitiveJvmKt.class). So, as we see, `expect`-classes are replaced with `actual`s
+Second, let's observe that the file `commonMain/TransitiveCommon.kt` doesn't have a corresponding class-file. It's because the only declaration in this file is `expect class TransitiveCommon`, which got replaced by `actual class TransitiveCommon`, declared in `transitiveJvm.kt` (and thus it placed in `TransitiveJvmKt.class`). So, as we see, `expect`-classes are replaced with `actual`s
 
 Finally, let's illustrate that some Kotlin-primitives are replaced with their platform counterparts as well. Let's look at bytecode of `JustCommonKt`:
 ```
