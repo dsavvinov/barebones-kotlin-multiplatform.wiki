@@ -28,9 +28,9 @@ common code in an interesting way: not only all `expect`s are substituted with `
 **Example**. Let's again look at the output of `AssembleJvm` called on `TransitiveDependency`:
 ```
 mpp-without-gradle/buildInfra/output/TransitiveDependency/assembly/jvmMain/org/jetbrains/kotlin/transitive/
-��- JustCommonKt.class
-��- TransitiveJvmKt.class
-��- TypealiasExpansion.class
+|- JustCommonKt.class
+|- TransitiveJvmKt.class
+L TypealiasExpansion.class
 ```
 
 First of all, we can see that the file `commonMain/justCommon.kt` with the simple function `fun justCommon(): String` got compiled into respective .class-file. This illustrates the point of platform-specific artifacts being "fat" and including the common API. 
