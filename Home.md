@@ -40,6 +40,8 @@ buildInfra
 
 ## Usage of kmmBuilder
 
+This project provides a simple program, called `kmmBuilder`, written in Kotlin, which invokes Kotlin Compiler and other low-level tools, on a simple dummy projects. Basically, you can see it as an extremely stupid build script. Read here how to play with it
+
 > ⚠️ NB! Provided tasks don't check their dependencies. E.g. if you try to `PACK_JVM` before `ASSEMBLE_JVM`, build will fail with some error or exception. If you want to learn about tasks dependencies, check `test`-folder in `logic` project
 
 ### Option 1. Assemble and use CLI
