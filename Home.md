@@ -51,21 +51,21 @@ This project provides a simple program, called `kmmBuilder`, written in Kotlin, 
 2. Build the CLI for `kmmBuilder`:
 
 ```
-~/mpp-without-gradle/buildInfra/logic
+~/barebones-kotlin-multiplatform/buildInfra/logic
 ❯ ./gradlew installDist
 ```
 
 3. Go to assembled CLI distribution:
 
 ```
-~/mpp-without-gradle/buildInfra/logic
+~/barebones-kotlin-multiplatform/buildInfra/logic
 ❯ cd build/install/kmmBuilder/bin
 ```
 
 4. Launch `kmmBuilder` executable
 
 ```
-~/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/logic/build/install/kmmBuilder/bin default ⇡
+~/barebones-kotlin-multiplatform/buildInfra/logic/build/install/kmmBuilder/bin default ⇡
 ❯ ./kmmBuilder
 Error: No project specified
 
@@ -83,11 +83,11 @@ Available projects:
 2. Launch application via Gradle `./gradlew run --args="<USUAL CLI ARGS GO HERE>"`, example:
 
 ```
-~/mpp-without-gradle/buildInfra/logic
+~/barebones-kotlin-multiplatform/buildInfra/logic
 ❯ ./gradlew run --args="TRANSITIVE ASSEMBLE_JVM"
 
 > Task :run
-Invoking KotlincJvm with -Xcommon-sources=/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/commonMain -Xmulti-platform -classpath /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib.jar:/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk7.jar:/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk8.jar -d /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/output/TransitiveDependency/assembly/jvmMain /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/jvmMain /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/commonMain
+Invoking KotlincJvm with -Xcommon-sources=/Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/sources/TransitiveDependency/src/commonMain -Xmulti-platform -classpath /Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/buildInfra/tools/kotlinc/lib/kotlin-stdlib.jar:/Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk7.jar:/Users/dmitry.savvinov/Repos/mbarebones-kotlin-multiplatform/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk8.jar -d /Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/buildInfra/output/TransitiveDependency/assembly/jvmMain /Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/sources/TransitiveDependency/src/jvmMain /Users/dmitry.savvinov/Repos/barebones-kotlin-multiplatform/sources/TransitiveDependency/src/commonMain
 
 BUILD SUCCESSFUL in 2s
 2 actionable tasks: 1 executed, 1 up-to-date
