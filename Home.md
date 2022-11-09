@@ -61,6 +61,8 @@ buildInfra
 ```
 
 4. Launch `kmmBuilder` executable
+
+```
 ~/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/logic/build/install/kmmBuilder/bin default ⇡
 ❯ ./kmmBuilder
 Error: No project specified
