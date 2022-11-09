@@ -40,4 +40,58 @@ buildInfra
 
 ## Usage
 
-TODO
+> ⚠️ NB! Provided tasks don't check their dependencies. E.g. if you try to `PACK_JVM` before `ASSEMBLE_JVM`, build will fail with some error or exception. If you want to learn about tasks dependencies, check `test`-folder in `logic` project
+
+### Option 1. Assemble and use CLI
+
+1. Navigate to `buildInfra/logic` folder
+
+2. Build the CLI for `kmmBuilder`:
+
+```
+~/mpp-without-gradle/buildInfra/logic
+❯ ./gradlew installDist
+```
+
+3. Go to assembled CLI distribution:
+
+```
+~/mpp-without-gradle/buildInfra/logic
+❯ cd build/install/kmmBuilder/bin
+```
+
+4. Launch `kmmBuilder` executable
+~/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/logic/build/install/kmmBuilder/bin default ⇡
+❯ ./kmmBuilder
+Error: No project specified
+
+Usage:
+    kmmBuilder <PROJECT> <TASK>
+
+Available projects:
+   <... read about CLI invocation here ...>
+```
+
+### Option 2. Launch application via Gradle
+
+1. Navigate to `buildInfra/logic` folder
+
+2. Launch application via Gradle `./gradlew run --args="<USUAL CLI ARGS GO HERE>"`, example:
+
+```
+~/mpp-without-gradle/buildInfra/logic
+❯ ./gradlew run --args="TRANSITIVE ASSEMBLE_JVM"
+
+> Task :run
+Invoking KotlincJvm with -Xcommon-sources=/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/commonMain -Xmulti-platform -classpath /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib.jar:/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk7.jar:/Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/tools/kotlinc/lib/kotlin-stdlib-jdk8.jar -d /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/buildInfra/output/TransitiveDependency/assembly/jvmMain /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/jvmMain /Users/dmitry.savvinov/Repos/mpp-without-gradle-clean/mpp-without-gradle/sources/TransitiveDependency/src/commonMain
+
+BUILD SUCCESSFUL in 2s
+2 actionable tasks: 1 executed, 1 up-to-date
+```
+
+### Option 3. Run tests from IDE
+
+1. Open the `logic` project in IntelliJ IDEA or any IDE of your choice
+2. There are classes `AssembleTests` and `PackTests` with runnable "test"-methods inside, you can launch them as usual tests. 
+
+> Those "tests" don't assert anything, they are used just as simple entry points
