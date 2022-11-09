@@ -27,7 +27,7 @@ common code in an interesting way: not only all `expect`s are substituted with `
 
 **Example**. Let's again look at the output of `AssembleJvm` called on `TransitiveDependency`:
 ```
-mpp-without-gradle/buildInfra/output/TransitiveDependency/assembly/jvmMain/org/jetbrains/kotlin/transitive/
+barebones-kotlin-multiplatform/buildInfra/output/TransitiveDependency/assembly/jvmMain/org/jetbrains/kotlin/transitive/
 |- JustCommonKt.class
 |- TransitiveJvmKt.class
 L TypealiasExpansion.class
