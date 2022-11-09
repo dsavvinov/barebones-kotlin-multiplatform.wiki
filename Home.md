@@ -38,7 +38,7 @@ buildInfra
         └── license
 ```
 
-## Usage
+## Usage of kmmBuilder
 
 > ⚠️ NB! Provided tasks don't check their dependencies. E.g. if you try to `PACK_JVM` before `ASSEMBLE_JVM`, build will fail with some error or exception. If you want to learn about tasks dependencies, check `test`-folder in `logic` project
 
