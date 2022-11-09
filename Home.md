@@ -6,8 +6,8 @@
    Note that there are `kotlinc-metadata` and `kotlinc-metadata.bat` shellscripts in `buildInfra/tools/kotlinc/bin` already. This is because we don't distribute them for now. This will be fixed
    in future updates. 
 
-2. Currently. Kotlin Distribution doesn't ship with `kotlin-stdlib-common.jar`. This will be fixed in further updates. For now, just download it manually from 
-   [Maven](https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib-common) and put into `buildInfra/tools/kotlinc/lib`, removing the verstion suffix (so the final `jar` has name `kotlin-stdlib-common.jar`)
+2. Currently. Kotlin Distribution doesn't ship with `kotlin-stdlib-common.jar`. This will be fixed in further updates. For now, `kotlin-stdlib-common.jar` from Kotlin 1.7.20 is pre-packed to the repo. If you need a different version, just download it manually from 
+   [Maven](https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib-common) and replace `kotlin-stdlib-common.jar` in `buildInfra/tools/kotlinc/lib`
 
 3. From the same release, download the `kotlin-native-<your-host>-<version>.zip` (I've used `macos-aarch64` for testing), unpack its contents to `buildInfra/tools` and **rename it to 
 	just `kotlin-native`**. 
